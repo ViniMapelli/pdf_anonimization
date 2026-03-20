@@ -176,4 +176,6 @@ Este projeto é uma **prova de conceito (PoC)** e pode ser evoluído para cenár
 ## 👨‍💻 Autor
 
 Projeto desenvolvido como demonstração técnica de anonimização de documentos utilizando Python.
+https://github.com/ViniMapelli
+https://www.linkedin.com/in/vinicius-mapelli-antunes/
 
